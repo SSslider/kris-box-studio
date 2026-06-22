@@ -23,3 +23,5 @@ agent-tools
 # OS
 .DS_Store
 Thumbs.db
+.solstice/
+.vercel
