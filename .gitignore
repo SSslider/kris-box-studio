@@ -1,0 +1,25 @@
+﻿# dependencies
+node_modules
+
+# next.js
+.next
+out
+
+# env
+.env
+.env*.local
+
+# vercel
+.vercel
+
+# debug
+npm-debug.log*
+
+# IDE / local
+.vscode
+terminals
+agent-tools
+
+# OS
+.DS_Store
+Thumbs.db
